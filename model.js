@@ -1,22 +1,12 @@
-const mongoose=require('mongoose')
-const BrandName=mongoose.Schema({
-    username:{
-        type:String,
-        required:true,
-    },
-    email:{
-        type:String,
-        required:true,
-        unique:true,
-    },
-    password:{
-        type:String,
-        required:true,
-    },
-    confirmpassword:{
-        type:String,
-        required:true
-    }
-    
-})
-module.exports=mongoose.model('BrandName',BrandName)
+const mongoose = require('mongoose');
+
+const birthdaySchema = new mongoose.Schema({
+  name: String,
+  birthday: Date,
+  email: String,
+  phone: String
+});
+
+module.exports = mongoose.model('Birthday', birthdaySchema);
+
+

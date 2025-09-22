@@ -22,9 +22,11 @@
     "jsonwebtoken": "^9.0.2",
     "mongodb": "^6.19.0",
     "mongoose": "^8.18.1",
+    "nodemailer": "^7.0.6",
     "polyfill": "^0.1.0",
     "react-router-dom": "^7.9.1",
     "switch": "^0.0.0",
+    "twilio": "^5.10.0",
     "url": "^0.11.4"
   },
   "devDependencies": {
