@@ -7,6 +7,6 @@ const birthdaySchema = new mongoose.Schema({
   phone: String
 });
 
-module.exports = mongoose.model('Birthday', birthdaySchema);
+module.exports = ('Birthday', birthdaySchema);
 
 
